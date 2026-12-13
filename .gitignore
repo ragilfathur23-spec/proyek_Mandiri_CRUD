@@ -1,0 +1,13 @@
+# Rahasia & konfigurasi lokal
+.env
+*.key
+
+# Sistem & editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Python / Node (sesuaikan)
+__pycache__/
+node_modules/
